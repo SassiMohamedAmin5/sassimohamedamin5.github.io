@@ -128,7 +128,7 @@ bloomRoseBtn.addEventListener('click', () => {
 
 // LOVE_START_DATE: change this to your relationship's start date (YYYY-MM-DD).
 // Example: const LOVE_START_DATE = '2024-08-15';
-const LOVE_START_DATE = '';
+const LOVE_START_DATE = '2022-03-10';
 const counterNote = document.getElementById('counterNote');
 function updateLoveCounter() {
   if (!LOVE_START_DATE) return;
