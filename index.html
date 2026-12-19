@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170d25">
+  <title>A Little Something for You ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+
+  <main>
+    <section class="screen active" id="welcome">
+      <div class="eyebrow">A LITTLE SURPRISE</div>
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+          <div class="envelope-back"></div>
+          <div class="letter-peek">For you ♡</div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-heart">♥</div>
+        </div>
+      </div>
+      <h1>I made something<br><span>just for you.</span></h1>
+      <p class="muted">A tiny little world with a few surprises inside.</p>
+      <button class="primary-btn" id="openBtn">Open your surprise <span>↗</span></button>
+      <p class="tiny-hint">Psst… turn your sound on 🎵</p>
+    </section>
+
+    <section class="screen" id="game">
+      <div class="eyebrow">A LITTLE GAME</div>
+      <h2>Catch my <span>heart!</span></h2>
+      <p class="muted">Tap or click the falling hearts. Catch 10 to unlock your surprise.</p>
+      <div class="game-stats">
+        <div><span class="stat-label">HEARTS CAUGHT</span><strong id="score">0</strong><span class="stat-small">/ 10</span></div>
+        <div><span class="stat-label">TIME</span><strong id="timer">30</strong><span class="stat-small"> sec</span></div>
+      </div>
+      <div class="game-area" id="gameArea" aria-label="Catch the falling hearts game">
+        <div class="game-start" id="gameStart">
+          <div class="big-heart">♡</div>
+          <p>Ready when you are!</p>
+          <button class="primary-btn" id="startGame">Let's play</button>
+        </div>
+        <div class="game-message" id="gameMessage"></div>
+      </div>
+      <p class="game-note">You can catch them with your finger on a phone, too. 💗</p>
+    </section>
+
+    <section class="screen" id="letter">
+      <div class="eyebrow">A MESSAGE FOR YOU</div>
+      <div class="letter-card">
+        <div class="card-flower">✿</div>
+        <p class="handwritten">To my favorite person,</p>
+        <h2>There are a million little things I love about you.</h2>
+        <p class="letter-copy">
+          Your smile, the way you make ordinary moments feel special,
+          and how even a simple conversation with you can make my day.
+          I made this little website to remind you that you mean so much to me.
+        </p>
+        <p class="letter-copy">I hope this makes you smile, even just a little. ❤️</p>
+        <p class="signature">With all my love, <span>♡</span></p>
+      </div>
+      <button class="primary-btn" id="memoriesBtn">One last thing… <span>♡</span></button>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="eyebrow">AND ONE MORE THING</div>
+      <div class="final-heart">♥</div>
+      <h1>My favorite place<br>is <span>with you.</span></h1>
+      <p class="muted final-copy">Thank you for being you. Here's to many more memories together.</p>
+      <img
+          class="couple-photo"
+          src="assets/us.jpg"
+          alt="Our favorite memory"
+>
+      <button class="text-btn" id="againBtn">Experience it again ↺</button>
+      <p class="tiny-hint">Made with love, just for you.</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
