@@ -109,18 +109,31 @@ h2 { font-size: clamp(2.1rem, 6vw, 3.4rem); margin: 10px 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
-.couple-photo {
-    width: min(100%, 300px);
-    height: 220px;
-    object-fit: cover;
-    border-radius: 14px;
-    margin: 25px auto 8px;
-    display: block;
-    border: 2px solid #ffb2d0;
-    box-shadow: 0 10px 35px #ff8eb533;
-    transition: transform 0.4s ease;
-}
 
-.couple-photo:hover {
-    transform: scale(1.05);
+
+/* Extra romantic surprises */
+.feature-card {
+  max-width: 540px; margin: 22px auto; padding: 25px clamp(18px, 5vw, 34px);
+  border: 1px solid #ffffff20; border-radius: 22px;
+  background: linear-gradient(145deg, #ffffff10, #ff9fc00a);
+  box-shadow: 0 16px 45px #08040d30;
 }
+.feature-icon { font-size: 2rem; }
+.feature-card h3 { font: 1.55rem 'Playfair Display', serif; margin: 8px 0; color: var(--pink-light); }
+.feature-card .muted { margin: 6px 0 14px; font-size: .9rem; }
+.rose-stage { min-height: 115px; display: grid; place-items: center; }
+.rose-bud { font-size: 3.6rem; filter: drop-shadow(0 0 16px #ff8eb566); transform-origin: bottom center; }
+.rose-stage.bloomed .rose-bud { animation: roseBloom .9s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes roseBloom { 0% { transform: scale(.2) rotate(-25deg); opacity: .2; } 65% { transform: scale(1.25) rotate(8deg); } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+.love-counter { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 18px 0 8px; }
+.love-counter div { min-width: 88px; padding: 12px 9px; border-radius: 14px; background: #ffffff0c; display: grid; gap: 3px; }
+.love-counter strong { font: 1.8rem 'Playfair Display', serif; color: var(--pink-light); }
+.love-counter span { color: var(--muted); font-size: .7rem; text-transform: uppercase; letter-spacing: .12em; }
+.counter-note { color: #bca5c2; font-size: .75rem; }
+.gift-grid { display: flex; justify-content: center; gap: 15px; margin: 18px 0; }
+.gift-box { border: 1px solid #ffb2d044; border-radius: 16px; padding: 12px 16px; min-width: 82px; color: var(--cream); background: #ffffff0c; cursor: pointer; transition: transform .2s, background .2s; }
+.gift-box:hover { transform: translateY(-5px) rotate(-2deg); background: #ff8eb522; }
+.gift-box span { display: block; font-size: 2rem; }
+.gift-box small { display: block; margin-top: 5px; color: var(--muted); }
+.gift-reveal { min-height: 45px; color: var(--pink-light); line-height: 1.6; font-family: 'Playfair Display', serif; font-size: 1.1rem; }
+@media (max-width: 420px) { .gift-grid { gap: 8px; } .gift-box { min-width: 72px; padding: 10px; } .love-counter div { min-width: 76px; } }

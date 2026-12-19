@@ -27,3 +27,11 @@ A small romantic interactive website, ready for GitHub Pages.
 6. After deployment, your site will be at `https://YOUR-USERNAME.github.io/for-her/`.
 
 No build step or backend is required. Google Fonts are optional; the page uses fallback fonts if offline.
+
+
+## New romantic features
+- Virtual rose: tap “Make it bloom”.
+- Love counter: open `script.js` and set `LOVE_START_DATE` to your date in `YYYY-MM-DD` format.
+- Mystery gifts: edit the three strings in the `giftMessages` array in `script.js`.
+
+After editing, upload the updated `index.html`, `style.css`, and `script.js` to your GitHub repository and commit the changes.
