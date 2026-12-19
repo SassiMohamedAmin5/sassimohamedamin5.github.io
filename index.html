@@ -49,6 +49,47 @@
       <p class="game-note">You can catch them with your finger on a phone, too. 💗</p>
     </section>
 
+    <section class="screen" id="extras">
+      <div class="eyebrow">THREE LITTLE SURPRISES</div>
+      <h2>Just for <span>you.</span></h2>
+      <p class="muted">A rose, a little reminder of our time together, and three mystery gifts.</p>
+
+      <div class="feature-card rose-card">
+        <div class="feature-icon">🌹</div>
+        <h3>A rose that never fades</h3>
+        <p class="muted">Tap the button and let a little flower bloom.</p>
+        <div class="rose-stage" id="roseStage" aria-live="polite"><div class="rose-bud">🌹</div></div>
+        <button class="primary-btn" id="bloomRose">Make it bloom</button>
+      </div>
+
+      <div class="feature-card counter-card">
+        <div class="feature-icon">⏳</div>
+        <h3>Every moment with you</h3>
+        <p class="muted">A little counter for the time we've shared.</p>
+        <div class="love-counter" id="loveCounter">
+          <div><strong id="loveDays">—</strong><span>days</span></div>
+          <div><strong id="loveHours">—</strong><span>hours</span></div>
+          <div><strong id="loveMinutes">—</strong><span>minutes</span></div>
+          <div><strong id="loveSeconds">—</strong><span>seconds</span></div>
+        </div>
+        <p class="counter-note" id="counterNote">Set your special date in script.js to start the counter.</p>
+      </div>
+
+      <div class="feature-card gifts-card">
+        <div class="feature-icon">🎁</div>
+        <h3>Choose a little gift</h3>
+        <p class="muted">There are three surprises. Pick whichever one calls to you.</p>
+        <div class="gift-grid">
+          <button class="gift-box" data-gift="0" aria-label="Open gift one"><span>🎁</span><small>Gift 1</small></button>
+          <button class="gift-box" data-gift="1" aria-label="Open gift two"><span>🎀</span><small>Gift 2</small></button>
+          <button class="gift-box" data-gift="2" aria-label="Open gift three"><span>💝</span><small>Gift 3</small></button>
+        </div>
+        <p class="gift-reveal" id="giftReveal" aria-live="polite">Choose a gift to reveal what's inside. ♡</p>
+      </div>
+
+      <button class="primary-btn" id="toLetterBtn">Continue to your letter <span>♡</span></button>
+    </section>
+
     <section class="screen" id="letter">
       <div class="eyebrow">A MESSAGE FOR YOU</div>
       <div class="letter-card">
@@ -71,11 +112,9 @@
       <div class="final-heart">♥</div>
       <h1>My favorite place<br>is <span>with you.</span></h1>
       <p class="muted final-copy">Thank you for being you. Here's to many more memories together.</p>
-      <img
-          class="couple-photo"
-          src="assets/us.jpg"
-          alt="Our favorite memory"
->
+      <div class="photo-placeholder">
+        <img src="assets/us.jpg" alt="A special memory of us">
+      </div>
       <button class="text-btn" id="againBtn">Experience it again ↺</button>
       <p class="tiny-hint">Made with love, just for you.</p>
     </section>
