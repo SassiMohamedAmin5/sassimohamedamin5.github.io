@@ -76,7 +76,7 @@ function finishGame(won) {
   gameArea.querySelectorAll('.falling-heart').forEach(h => h.remove());
   if (won) {
     gameMessage.textContent = 'You caught them all… and they are all yours. ❤️';
-    setTimeout(() => showScreen('extras'), 1500);
+    setTimeout(() => showScreen('letter'), 1500);
   } else {
     gameMessage.textContent = 'So close! Every heart is still yours. Try again?';
     gameStart.style.display = 'flex';
@@ -113,53 +113,3 @@ const ambientStyle = document.createElement('style');
 ambientStyle.textContent = '@keyframes ambientRise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}';
 document.head.appendChild(ambientStyle);
 setInterval(ambientHeart, 900);
-
-
-// Virtual rose: bloom when she taps the button.
-const bloomRoseBtn = document.getElementById('bloomRose');
-const roseStage = document.getElementById('roseStage');
-bloomRoseBtn.addEventListener('click', () => {
-  roseStage.classList.remove('bloomed');
-  void roseStage.offsetWidth;
-  roseStage.classList.add('bloomed');
-  showToast('A rose for you, today and always. 🌹');
-  bloomRoseBtn.textContent = 'Bloom again ♡';
-});
-
-// LOVE_START_DATE: change this to your relationship's start date (YYYY-MM-DD).
-// Example: const LOVE_START_DATE = '2024-08-15';
-const LOVE_START_DATE = '2022-03-10';
-const counterNote = document.getElementById('counterNote');
-function updateLoveCounter() {
-  if (!LOVE_START_DATE) return;
-  const start = new Date(`${LOVE_START_DATE}T00:00:00`);
-  if (Number.isNaN(start.getTime()) || start > new Date()) {
-    counterNote.textContent = 'Please set a valid date in script.js.';
-    return;
-  }
-  counterNote.textContent = 'And counting… every second is another little memory. ♡';
-  const total = Math.floor((Date.now() - start.getTime()) / 1000);
-  document.getElementById('loveDays').textContent = Math.floor(total / 86400).toLocaleString();
-  document.getElementById('loveHours').textContent = Math.floor((total % 86400) / 3600);
-  document.getElementById('loveMinutes').textContent = Math.floor((total % 3600) / 60);
-  document.getElementById('loveSeconds').textContent = total % 60;
-}
-updateLoveCounter();
-setInterval(updateLoveCounter, 1000);
-
-// Edit these three messages to make the mystery gifts personal.
-const giftMessages = [
-  'Your first gift: one thousand kisses, delivered whenever you need them. 💋',
-  'Your second gift: a promise to keep making beautiful memories with you. ✨',
-  'Your third gift: no matter where life takes us, you will always be special to me. ❤️'
-];
-document.querySelectorAll('.gift-box').forEach(box => {
-  box.addEventListener('click', () => {
-    const index = Number(box.dataset.gift);
-    document.getElementById('giftReveal').textContent = giftMessages[index];
-    box.classList.add('opened');
-    box.querySelector('span').textContent = '💖';
-  });
-});
-
-document.getElementById('toLetterBtn').addEventListener('click', () => showScreen('letter'));
